@@ -34,7 +34,7 @@ and reproducible working environment across my machines.
 
 | Component | Configuration |
 | :--- | :--- |
-| 💻 Hardware | Apple MacBook Pro M1 & M2 |
+| 💻 Hardware | Apple MacBook Pro |
 | 🍎 Operating System | macOS |
 | 📝 Code Editor | [Zed](https://zed.dev) |
 | 🐚 Shell | Zsh |
