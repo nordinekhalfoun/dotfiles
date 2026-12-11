@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ⚡ Dotfiles
+# My ⚡ Dotfiles
 
 ### My personal development environment
 
