@@ -22,7 +22,7 @@
 Welcome to my personal dotfiles repository!
 
 I'm **Nordine Khalfoun**, a System & Network Engineer
-with over 15 years of experience and a macOS enthusiast.
+with over 20 years of experience and a macOS enthusiast.
 
 This repository contains my personal configuration
 files, customizations, themes and development tools.
